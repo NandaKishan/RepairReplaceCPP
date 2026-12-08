@@ -1,0 +1,8 @@
+/Users/nanda/Desktop/RepairReplace_CPP/build/CMakeFiles/repair_core.dir
+/Users/nanda/Desktop/RepairReplace_CPP/build/CMakeFiles/RepairReplaceCLI.dir
+/Users/nanda/Desktop/RepairReplace_CPP/build/CMakeFiles/RepairReplaceGUI.dir
+/Users/nanda/Desktop/RepairReplace_CPP/build/CMakeFiles/repair_tests.dir
+/Users/nanda/Desktop/RepairReplace_CPP/build/CMakeFiles/report_probe.dir
+/Users/nanda/Desktop/RepairReplace_CPP/build/CMakeFiles/test.dir
+/Users/nanda/Desktop/RepairReplace_CPP/build/CMakeFiles/edit_cache.dir
+/Users/nanda/Desktop/RepairReplace_CPP/build/CMakeFiles/rebuild_cache.dir

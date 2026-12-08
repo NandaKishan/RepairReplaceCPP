@@ -1,0 +1,2 @@
+/usr/bin/ar qc librepair_core.a CMakeFiles/repair_core.dir/src/Device.cpp.o CMakeFiles/repair_core.dir/src/CostCalculator.cpp.o CMakeFiles/repair_core.dir/src/EnvironmentalCalculator.cpp.o CMakeFiles/repair_core.dir/src/DecisionReport.cpp.o
+/usr/bin/ranlib librepair_core.a

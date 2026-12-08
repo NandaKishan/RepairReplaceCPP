@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/report_probe.dir/tests/report_probe.cpp.o -o report_probe  librepair_core.a
